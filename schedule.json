@@ -1,128 +1,6 @@
 {
-  "updated": "2026-12-08 15:03 EST",
+  "updated": "2026-12-09 05:00 EST",
   "days": {
-    "20261208": {
-      "date": "Tuesday, December 8",
-      "games": [
-        {
-          "league": "UEFA Champions League",
-          "time": "12:45 PM",
-          "match": "Viking FK vs Feyenoord Rotterdam",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T17:45Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "12:45 PM",
-          "match": "Villarreal vs Sabah FK",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T17:45Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "AEK Athens vs Galatasaray",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "AS Roma vs Sporting CP",
-          "source": "CBSSN \u00b7 Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "Aston Villa vs Paris Saint-Germain",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "Barcelona vs Manchester City",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "Bayern Munich vs Slavia Prague",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "Manchester United vs RB Leipzig",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "UEFA Champions League",
-          "time": "3:00 PM",
-          "match": "Napoli vs Club Brugge",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
-          "round_label": "Group"
-        },
-        {
-          "league": "EFL Championship",
-          "time": "2:45 PM",
-          "match": "Queens Park Rangers vs Wolverhampton Wanderers",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T19:45Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png"
-        },
-        {
-          "league": "EFL Championship",
-          "time": "2:45 PM",
-          "match": "Wrexham vs Charlton Athletic",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T19:45Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png"
-        },
-        {
-          "league": "EFL Championship",
-          "time": "3:00 PM",
-          "match": "West Ham United vs Middlesbrough",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-08T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png"
-        }
-      ]
-    },
     "20261209": {
       "date": "Wednesday, December 9",
       "games": [
@@ -632,6 +510,15 @@
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
         },
         {
+          "league": "German Bundesliga",
+          "time": "2:30 PM",
+          "match": "Hamburg SV vs Schalke 04",
+          "source": "USA Network",
+          "kick_utc": "2026-12-11T19:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+        },
+        {
           "league": "La Liga",
           "time": "3:00 PM",
           "match": "Elche vs Sevilla",
@@ -806,6 +693,182 @@
           "kick_utc": "2026-12-12T20:00Z",
           "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+        }
+      ]
+    },
+    "20261213": {
+      "date": "Sunday, December 13",
+      "games": [
+        {
+          "league": "International Friendly",
+          "time": "3:30 PM",
+          "match": "United States vs Jamaica",
+          "source": "TNT \u00b7 HBO Max \u00b7 Peacock",
+          "kick_utc": "2026-12-13T20:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png"
+        },
+        {
+          "league": "Premier League",
+          "time": "9:00 AM",
+          "match": "Arsenal vs AFC Bournemouth",
+          "source": "Peacock",
+          "kick_utc": "2026-12-13T14:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+        },
+        {
+          "league": "Premier League",
+          "time": "9:00 AM",
+          "match": "Brighton & Hove Albion vs Everton",
+          "source": "Peacock",
+          "kick_utc": "2026-12-13T14:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+        },
+        {
+          "league": "Premier League",
+          "time": "9:00 AM",
+          "match": "Sunderland vs Nottingham Forest",
+          "source": "Peacock",
+          "kick_utc": "2026-12-13T14:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+        },
+        {
+          "league": "Premier League",
+          "time": "11:30 AM",
+          "match": "Coventry City vs Aston Villa",
+          "source": "Peacock",
+          "kick_utc": "2026-12-13T16:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+        },
+        {
+          "league": "Premier League",
+          "time": "2:00 PM",
+          "match": "Crystal Palace vs Manchester United",
+          "source": "Peacock",
+          "kick_utc": "2026-12-13T19:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+        },
+        {
+          "league": "EFL Championship",
+          "time": "9:00 AM",
+          "match": "Lincoln City vs Norwich City",
+          "source": "Paramount+",
+          "kick_utc": "2026-12-13T14:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png"
+        },
+        {
+          "league": "Serie A",
+          "time": "6:30 AM",
+          "match": "Lazio vs AS Roma",
+          "source": "Paramount+",
+          "kick_utc": "2026-12-13T11:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+        },
+        {
+          "league": "Serie A",
+          "time": "9:00 AM",
+          "match": "Internazionale vs Torino",
+          "source": "CBSSN",
+          "kick_utc": "2026-12-13T14:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
+        },
+        {
+          "league": "Serie A",
+          "time": "12:00 PM",
+          "match": "Parma vs Fiorentina",
+          "source": "Paramount+",
+          "kick_utc": "2026-12-13T17:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+        },
+        {
+          "league": "Serie A",
+          "time": "2:45 PM",
+          "match": "Napoli vs AC Milan",
+          "source": "Paramount+",
+          "kick_utc": "2026-12-13T19:45Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+        },
+        {
+          "league": "La Liga",
+          "time": "8:00 AM",
+          "match": "Atl\u00e9tico Madrid vs Valencia",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T13:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+        },
+        {
+          "league": "La Liga",
+          "time": "10:15 AM",
+          "match": "Deportivo vs Athletic Club",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T15:15Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+        },
+        {
+          "league": "La Liga",
+          "time": "12:30 PM",
+          "match": "Real Sociedad vs Getafe",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T17:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+        },
+        {
+          "league": "La Liga",
+          "time": "3:00 PM",
+          "match": "Real Madrid vs Osasuna",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T20:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+        },
+        {
+          "league": "Dutch Eredivisie",
+          "time": "6:15 AM",
+          "match": "PSV Eindhoven vs Telstar",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T11:15Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png"
+        },
+        {
+          "league": "Dutch Eredivisie",
+          "time": "8:30 AM",
+          "match": "FC Groningen vs Feyenoord Rotterdam",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T13:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+        },
+        {
+          "league": "Dutch Eredivisie",
+          "time": "10:45 AM",
+          "match": "AZ Alkmaar vs NEC Nijmegen",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T15:45Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png"
+        },
+        {
+          "league": "Dutch Eredivisie",
+          "time": "2:00 PM",
+          "match": "Ajax Amsterdam vs SC Cambuur",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-13T19:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png"
         }
       ]
     }
