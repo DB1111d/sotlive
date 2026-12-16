@@ -44,6 +44,8 @@ const LEAGUE_ORDER = [
   'Liga MX',
   'Leagues Cup',
   'World Cup Qualifying',
+  'UEFA Nations League',
+  'CONCACAF Nations League',
   'International Friendly',
   'Friendly',
 ];
@@ -105,6 +107,7 @@ const BADGE_MAP = {
   'NBC':              { cls: 'source-usa',     label: 'NBC' },
   'NBCSN':            { cls: 'source-usa',     label: 'NBCSN' },
   'USA Network':      { cls: 'source-usa',     label: 'USA Network' },
+  'Fandango':         { cls: 'source-fandango', label: 'Fandango' },
   'FOX':              { cls: 'source-fox',     label: 'FOX' },
   'FS1':              { cls: 'source-fox',     label: 'FS1' },
   'FS2':              { cls: 'source-fox',     label: 'FS2' },
@@ -299,7 +302,7 @@ function buildPanel(key, day) {
     grouped[g.league].items.push(g);
   }
 
-  const PRIORITY_LEAGUES = ['FIFA World Cup', 'World Cup Qualifying', 'International Friendly', 'Friendly'];
+  const PRIORITY_LEAGUES = ['FIFA World Cup', 'World Cup Qualifying', 'UEFA Nations League', 'CONCACAF Nations League', 'International Friendly', 'Friendly'];
 
   const sortedGrouped = Object.fromEntries(
     Object.entries(grouped).sort(([a], [b]) => {

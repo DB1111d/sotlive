@@ -56,6 +56,8 @@ ESPN_LEAGUES = {
     "uefa.champions": "UEFA Champions League",
     "uefa.europa":    "UEFA Europa League",
     "uefa.europa.conf": "UEFA Europa Conference League",
+    "uefa.nations":            "UEFA Nations League",
+    "concacaf.nations.league": "CONCACAF Nations League",
     # uefa.europa.conf added — if it returns 400 the scoreboard scraper below is a fallback
 }
 
@@ -68,6 +70,11 @@ ESPN_SOURCE_MAP = {
     "ESPNU":                   "ESPN+",
     "ESPNEWS":                 "ESPN+",
     "Hulu":                    "Hulu",
+    "Fandango":                "Fandango",
+    "Fandango Stream":         "Fandango",
+    "Fandango at Home":        "Fandango",
+    "USA Network":             "USA Network",
+    "USA":                     "USA Network",
     "ABC":                     "ABC",
     "CBS":                     "CBS",
     "Paramount+":              "Paramount+",
@@ -135,6 +142,8 @@ SHOW_KEYWORDS = [
 LEAGUE_ORDER = [
     "FIFA World Cup",
     "World Cup Qualifying",
+    "UEFA Nations League",
+    "CONCACAF Nations League",
     "International Friendly",
     "UEFA Champions League",
     "UEFA Europa League",
@@ -392,6 +401,11 @@ def fetch_espn_league_day(league_slug: str, league_name: str, date_str: str) -> 
                         if mapped and mapped not in source_names:
                             source_names.append(mapped)
 
+            # Bundesliga (2026-27+): English-language rights are USA Network + Fandango.
+            # Peacock only carries the Spanish-language feed, so don't show it.
+            if league_name == "German Bundesliga":
+                source_names = [s for s in source_names if s != "Peacock"]
+
             # Default source per league if none found
             if not source_names:
                 if league_name in ENGLISH_ONLY_LEAGUES:
@@ -400,11 +414,15 @@ def fetch_espn_league_day(league_slug: str, league_name: str, date_str: str) -> 
                     source_names = ["Apple TV"]
                 elif league_name == "Premier League":
                     source_names = ["Peacock"]
+                elif league_name == "German Bundesliga":
+                    # Every match not on USA Network streams free on Fandango
+                    source_names = ["Fandango"]
                 elif league_name in {"US Open Cup", "USL Championship", "USL League One", "EFL Championship", "International Friendly", "World Cup Qualifying"}:
                     # No known broadcaster — skip the game entirely
                     continue
                 else:
                     # No broadcaster found — skip, don't make one up
+                    print(f"    Skipped (no US English broadcaster): [{league_name}] {match_title}")
                     continue
 
             source = " · ".join(source_names) if source_names else ""
