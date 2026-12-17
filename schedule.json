@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-16 23:53 EST",
+  "updated": "2026-12-17 09:54 EST",
   "days": {
-    "20261216": {
-      "date": "Wednesday, December 16",
-      "games": []
-    },
     "20261217": {
       "date": "Thursday, December 17",
       "games": [
@@ -661,6 +657,29 @@
           "kick_utc": "2026-12-20T19:00Z",
           "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png"
+        }
+      ]
+    },
+    "20261221": {
+      "date": "Monday, December 21",
+      "games": [
+        {
+          "league": "Premier League",
+          "time": "3:00 PM",
+          "match": "Chelsea vs Aston Villa",
+          "source": "USA Network",
+          "kick_utc": "2026-12-21T20:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+        },
+        {
+          "league": "La Liga",
+          "time": "3:00 PM",
+          "match": "Athletic Club vs Real Betis",
+          "source": "ESPN+",
+          "kick_utc": "2026-12-21T20:00Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
         }
       ]
     }
