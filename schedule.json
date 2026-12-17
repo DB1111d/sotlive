@@ -1,28 +1,9 @@
 {
-  "updated": "2026-12-16 15:50 EST",
+  "updated": "2026-12-16 23:53 EST",
   "days": {
     "20261216": {
       "date": "Wednesday, December 16",
-      "games": [
-        {
-          "league": "Carabao Cup",
-          "time": "2:30 PM",
-          "match": "Crystal Palace vs Sunderland",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-16T19:30Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
-        },
-        {
-          "league": "Carabao Cup",
-          "time": "3:00 PM",
-          "match": "Liverpool vs AFC Bournemouth",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-16T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-        }
-      ]
+      "games": []
     },
     "20261217": {
       "date": "Thursday, December 17",
@@ -256,6 +237,15 @@
           "kick_utc": "2026-12-18T19:45Z",
           "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "2:30 PM",
+          "match": "Bayern Munich vs Werder Bremen",
+          "source": "Fandango",
+          "kick_utc": "2026-12-18T19:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png"
         }
       ]
     },
@@ -399,6 +389,42 @@
         },
         {
           "league": "German Bundesliga",
+          "time": "9:30 AM",
+          "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+          "source": "Fandango",
+          "kick_utc": "2026-12-19T14:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "9:30 AM",
+          "match": "FC Augsburg vs SC Paderborn 07",
+          "source": "Fandango",
+          "kick_utc": "2026-12-19T14:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "9:30 AM",
+          "match": "Mainz vs FC Cologne",
+          "source": "Fandango",
+          "kick_utc": "2026-12-19T14:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "9:30 AM",
+          "match": "SV Elversberg vs Hamburg SV",
+          "source": "Fandango",
+          "kick_utc": "2026-12-19T14:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
+        },
+        {
+          "league": "German Bundesliga",
           "time": "12:30 PM",
           "match": "RB Leipzig vs Borussia Dortmund",
           "source": "USA Network",
@@ -536,6 +562,33 @@
           "kick_utc": "2026-12-20T19:45Z",
           "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "9:30 AM",
+          "match": "SC Freiburg vs VfB Stuttgart",
+          "source": "Fandango",
+          "kick_utc": "2026-12-20T14:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "11:30 AM",
+          "match": "1. FC Union Berlin vs TSG Hoffenheim",
+          "source": "Fandango",
+          "kick_utc": "2026-12-20T16:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png"
+        },
+        {
+          "league": "German Bundesliga",
+          "time": "1:30 PM",
+          "match": "Schalke 04 vs Borussia M\u00f6nchengladbach",
+          "source": "Fandango",
+          "kick_utc": "2026-12-20T18:30Z",
+          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
         },
         {
           "league": "La Liga",
