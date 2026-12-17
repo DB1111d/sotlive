@@ -6,6 +6,8 @@ Cross-references against today's schedule to filter and canonicalize team names.
 
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone
@@ -254,48 +256,86 @@ def today_utc_midnight_ts():
     eastern_midnight = now.replace(hour=0, minute=0, second=0, microsecond=0)
     return int(eastern_midnight.astimezone(timezone.utc).timestamp())
 
-def fetch_posts(after_ts):
-    """Paginate through r/soccer new posts since after_ts using Reddit's public JSON API."""
-    all_posts = []
-    after_fullname = None
+# Reddit shut off logged-out access (JSON/RSS) in Nov 2026, so posts now come from
+# Arctic Shift, a free public archive of Reddit that runs about 15 minutes behind live.
+# Docs: https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md
+ARCTIC_SHIFT_URL = "https://arctic-shift.photon-reddit.com/api/posts/search"
+PAGE_SIZE        = 100   # API maximum per request
+MAX_PAGES        = 30    # safety cap (3,000 posts)
+MAX_RETRIES      = 4
 
+
+def _iso(ts):
+    """Epoch seconds -> ISO 8601 UTC string, the date format Arctic Shift accepts."""
+    return datetime.fromtimestamp(int(ts), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _get_json(url):
+    """GET a URL and return parsed JSON. Retries on rate limits, timeouts and server errors."""
     headers = {
         "User-Agent": "sotlive-goalfeed/1.0 (github.com/DB1111d/sotlive)",
         "Accept": "application/json",
     }
-
-    while True:
-        url = f"https://www.reddit.com/r/{SUBREDDIT}/new.json?limit=100&raw_json=1"
-        if after_fullname:
-            url += f"&after={after_fullname}"
-
-        req = urllib.request.Request(url, headers=headers)
+    for attempt in range(1, MAX_RETRIES + 1):
         try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-        except Exception as e:
-            print(f"  Fetch error: {e}")
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            wait = 5 * attempt
+            if e.code == 429:
+                try:
+                    wait = min(int(e.headers.get("X-RateLimit-Reset", wait)), 60)
+                except (TypeError, ValueError):
+                    pass
+            elif e.code < 500:
+                try:
+                    detail = e.read()[:300].decode("utf-8", "replace")
+                except Exception:
+                    detail = ""
+                print(f"  Fetch error: HTTP {e.code} {detail}")
+                print(f"  Request was: {url}")
+                return None          # 4xx other than 429 won't fix itself
+            print(f"  HTTP {e.code} — retry {attempt}/{MAX_RETRIES} in {wait}s")
+        except Exception as e:       # timeouts, connection resets, bad JSON
+            wait = 5 * attempt
+            print(f"  Fetch error: {e} — retry {attempt}/{MAX_RETRIES} in {wait}s")
+        if attempt < MAX_RETRIES:
+            time.sleep(wait)
+    return None
+
+
+def fetch_posts(after_ts):
+    """Return r/soccer posts created since after_ts (epoch seconds), newest first."""
+    all_posts = []
+    seen_ids = set()
+    before_ts = None
+
+    for _ in range(MAX_PAGES):
+        params = {"subreddit": SUBREDDIT, "after": _iso(after_ts), "sort": "desc", "limit": PAGE_SIZE}
+        if before_ts is not None:
+            params["before"] = _iso(before_ts)
+        data = _get_json(ARCTIC_SHIFT_URL + "?" + urllib.parse.urlencode(params))
+        if data is None:
+            print("  Arctic Shift unavailable — keeping whatever was already collected")
             break
 
-        children = data.get("data", {}).get("children", [])
-        if not children:
-            break
-
-        posts = [c["data"] for c in children if c.get("kind") == "t3"]
+        posts = data.get("data", []) if isinstance(data, dict) else data
         if not posts:
             break
 
-        # Stop if oldest post is before today
-        oldest_ts = min(int(p.get("created_utc", 0)) for p in posts)
-        # Only keep posts from today
-        todays_posts = [p for p in posts if int(p.get("created_utc", 0)) >= after_ts]
-        all_posts.extend(todays_posts)
-        print(f"  Fetched {len(todays_posts)} posts from today (total: {len(all_posts)})")
+        fresh = [p for p in posts if p.get("id") and p["id"] not in seen_ids]
+        for p in fresh:
+            seen_ids.add(p["id"])
+        all_posts.extend(fresh)
+        print(f"  Fetched {len(fresh)} posts (total: {len(all_posts)})")
 
-        if oldest_ts < after_ts or len(children) < 100:
+        # Done if this was the last page, or nothing new came back (avoids looping forever)
+        if len(posts) < PAGE_SIZE or not fresh:
             break
 
-        after_fullname = children[-1]["data"]["name"]
+        # Page backwards in time. +1 keeps posts that share the oldest second; ids de-dupe them.
+        before_ts = min(int(p.get("created_utc", 0)) for p in posts) + 1
 
     return all_posts
 
