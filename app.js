@@ -59,6 +59,15 @@ function tabLabel(key) {
   return { label, short };
 }
 
+// Only show today (Eastern time) and later. schedule.json is rebuilt on a timer, so for a
+// few hours after midnight ET it can still contain yesterday — hide that day here.
+function visibleDateKeys(days) {
+  const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
+  const keys = Object.keys(days);
+  const upcoming = keys.filter(k => k >= todayKey);
+  return upcoming.length ? upcoming : keys;   // if the file is completely stale, show it rather than nothing
+}
+
 function normalize(str) {
   return str.toLowerCase()
     .replace(/[áàä]/g, 'a').replace(/[éèë]/g, 'e')
@@ -849,7 +858,7 @@ async function switchSport(sport) {
   }
 
   // Build tabs and panels for sports
-  const dateKeys  = Object.keys(data.days);
+  const dateKeys  = visibleDateKeys(data.days);
   let firstActive = true;
 
   dateKeys.forEach((key) => {
@@ -989,7 +998,7 @@ async function init() {
 
   const tabsEl    = document.getElementById('tabs');
   const contentEl = document.getElementById('content');
-  const dateKeys  = Object.keys(data.days);
+  const dateKeys  = visibleDateKeys(data.days);
   let firstActive = true;
 
   dateKeys.forEach((key) => {
