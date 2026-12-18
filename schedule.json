@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-17 23:13 EST",
+  "updated": "2026-12-18 09:44 EST",
   "days": {
-    "20261217": {
-      "date": "Thursday, December 17",
-      "games": []
-    },
     "20261218": {
       "date": "Friday, December 18",
       "games": [
@@ -492,6 +488,10 @@
           "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
         }
       ]
+    },
+    "20261222": {
+      "date": "Tuesday, December 22",
+      "games": []
     }
   }
 }
