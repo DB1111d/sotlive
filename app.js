@@ -293,11 +293,14 @@ function buildPanel(key, day) {
 
   const games = day.games || [];
   const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
-  const goalfeedBanner = key === todayKey ? `
+  // GoalFeed link hidden for now. To bring it back, delete the next line and
+  // uncomment the block below it.
+  const goalfeedBanner = '';
+  /* const goalfeedBanner = key === todayKey ? `
     <a href="soccer-goals.html" class="goalfeed-banner">
       <span class="goalfeed-banner-icon">🥅</span>
       <span class="goalfeed-banner-text"><span class="goalfeed-green">GOAL</span>FEED</span>
-    </a>` : '';
+    </a>` : ''; */
 
   if (games.length === 0) {
     panel.dataset.empty = 'true';
@@ -985,7 +988,9 @@ async function init() {
     data = await res.json();
   } catch (e) {
     const todayKey = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }).replace(/-/g, '');
-    const goalfeedBanner = `<a href="soccer-goals.html" class="goalfeed-banner"><span class="goalfeed-banner-icon">🥅</span><span class="goalfeed-banner-text"><span class="goalfeed-green">GOAL</span>FEED</span></a>`;
+    // GoalFeed link hidden for now (restore by uncommenting the line below and deleting this one)
+    const goalfeedBanner = '';
+    // const goalfeedBanner = `<a href="soccer-goals.html" class="goalfeed-banner"><span class="goalfeed-banner-icon">🥅</span><span class="goalfeed-banner-text"><span class="goalfeed-green">GOAL</span>FEED</span></a>`;
     document.getElementById('content').innerHTML =
       goalfeedBanner + '<div class="empty"><div class="empty-icon">⚠️</div>Whoopsies — we\'re working to get games shown.</div>';
     hideTzPicker();
