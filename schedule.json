@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-18 23:08 EST",
+  "updated": "2026-12-19 08:53 EST",
   "days": {
-    "20261218": {
-      "date": "Friday, December 18",
-      "games": [
-        {
-          "league": "MLS",
-          "time": "9:00 PM",
-          "match": "Vancouver Whitecaps vs New England Revolution",
-          "source": "Apple TV",
-          "kick_utc": "2026-12-19T02:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
-        }
-      ]
-    },
     "20261219": {
       "date": "Saturday, December 19",
       "games": [
@@ -455,6 +441,10 @@
     },
     "20261222": {
       "date": "Tuesday, December 22",
+      "games": []
+    },
+    "20261223": {
+      "date": "Wednesday, December 23",
       "games": []
     }
   }
