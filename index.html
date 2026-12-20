@@ -7,29 +7,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&family=Playfair+Display:wght@600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
 
-  <!-- Beacon Analytics -->
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZKE6RRBC6"></script>
   <script>
-  (function() {
-    var TRACKING_URL = 'https://nlmytm1ro3.execute-api.us-east-2.amazonaws.com/prod/track';
-    var SITE = 'db1111d.github.io/sotlive';
-    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') return;
-    if (/bot|crawler|spider|crawling/i.test(navigator.userAgent)) return;
-    try {
-      fetch(TRACKING_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          site: SITE,
-          path: location.pathname,
-          referrer: document.referrer || 'direct',
-          userAgent: navigator.userAgent,
-        }),
-        keepalive: true,
-      });
-    } catch (e) {}
-  })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      gtag('config', 'G-CZKE6RRBC6');
+    }
   </script>
-  <!-- End Beacon Analytics -->
+  <!-- End Google Analytics -->
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -751,56 +739,17 @@
   <script src="app.js"></script>
 
   <script>
-  (function() {
-    const TRACK_API = 'https://nlmytm1ro3.execute-api.us-east-2.amazonaws.com/prod/track';
-    const SITE = 'db1111d.github.io/sotlive';
-
-    let sessionId = sessionStorage.getItem('_bsid');
-    if (!sessionId) {
-      sessionId = Math.random().toString(36).slice(2) + Date.now().toString(36);
-      sessionStorage.setItem('_bsid', sessionId);
-    }
-
-    function send(payload) {
-      const body = Object.assign({
-        site: SITE,
-        path: location.pathname,
-        referrer: document.referrer || 'direct',
-        userAgent: navigator.userAgent,
-        sessionId,
-      }, payload);
-
-      if (payload.eventType === 'pageleave' && navigator.sendBeacon) {
-        navigator.sendBeacon(TRACK_API, JSON.stringify(body));
-      } else {
-        fetch(TRACK_API, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(body),
-          keepalive: true,
-        }).catch(() => {});
-      }
-    }
-
-    const pageStart = Date.now();
-    send({ eventType: 'pageview' });
-
-    function onLeave() {
-      send({ eventType: 'pageleave', duration: Date.now() - pageStart });
-    }
-    window.addEventListener('pagehide', onLeave);
-    window.addEventListener('beforeunload', onLeave);
-
-    document.addEventListener('click', function(e) {
-      const el = e.target.closest('a, button, [role="button"], input[type="submit"], input[type="button"]');
-      if (!el) return;
-      const tag = el.tagName.toLowerCase();
-      const text = (el.innerText || el.value || el.getAttribute('aria-label') || '').trim().slice(0, 100);
-      const href = el.getAttribute('href') || '';
-      if (tag === 'a' && (!href || href === '#')) return;
-      send({ eventType: 'click', elementTag: tag, elementText: text || undefined, elementHref: href || undefined });
-    }, true);
-  })();
+  // Click tracking → Google Analytics (page views and time on page are recorded by GA automatically)
+  document.addEventListener('click', function(e) {
+    if (typeof gtag !== 'function') return;
+    const el = e.target.closest('a, button, [role="button"], input[type="submit"], input[type="button"]');
+    if (!el) return;
+    const tag = el.tagName.toLowerCase();
+    const text = (el.innerText || el.value || el.getAttribute('aria-label') || '').trim().slice(0, 100);
+    const href = el.getAttribute('href') || '';
+    if (tag === 'a' && (!href || href === '#')) return;
+    gtag('event', 'element_click', { element_tag: tag, element_text: text || undefined, element_href: href || undefined });
+  }, true);
   </script>
 
 </body>

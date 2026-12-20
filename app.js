@@ -919,6 +919,17 @@ async function switchSport(sport) {
 }
 
 // ── Contact form ──────────────────────────────────────────────────
+// Submissions go to the "SOTLive Contact" Google Form.
+const GOOGLE_FORM = {
+  action: 'https://docs.google.com/forms/d/e/1FAIpQLSdIXr5F1ongZ0Ihrj6oGz_gZ1fNIjFEKJJV3JTbO5MbMWoXlQ/formResponse',
+  fields: {
+    name:    'entry.1857781575',
+    email:   'entry.314604883',
+    subject: 'entry.1903388624',
+    message: 'entry.360763199',
+  },
+};
+
 async function submitContact() {
   const name    = document.getElementById('cf-name').value.trim();
   const email   = document.getElementById('cf-email').value.trim();
@@ -938,22 +949,22 @@ async function submitContact() {
   status.textContent = '';
 
   try {
-    const res = await fetch('https://xh66q28v71.execute-api.us-east-2.amazonaws.com/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ source: 'sotlive', name, email, subject, message })
-    });
+    // Google Forms only accepts no-cors posts, so the response can't be read;
+    // a network failure still lands in the catch below.
+    const body = new URLSearchParams();
+    body.append(GOOGLE_FORM.fields.name,    name);
+    body.append(GOOGLE_FORM.fields.email,   email);
+    body.append(GOOGLE_FORM.fields.subject, subject);
+    body.append(GOOGLE_FORM.fields.message, message);
+    await fetch(GOOGLE_FORM.action, { method: 'POST', mode: 'no-cors', body });
 
-    if (res.ok) {
-      status.className = 'contact-status success';
-      status.textContent = '✓ Message sent! We\'ll get back to you soon.';
-      document.getElementById('cf-name').value    = '';
-      document.getElementById('cf-email').value   = '';
-      document.getElementById('cf-subject').value = '';
-      document.getElementById('cf-message').value = '';
-    } else {
-      throw new Error('Server error');
-    }
+    status.className = 'contact-status success';
+    status.textContent = '✓ Message sent! We\'ll get back to you soon.';
+    document.getElementById('cf-name').value    = '';
+    document.getElementById('cf-email').value   = '';
+    document.getElementById('cf-subject').value = '';
+    document.getElementById('cf-message').value = '';
+    if (typeof gtag === 'function') gtag('event', 'contact_submit');
   } catch (e) {
     status.className = 'contact-status error';
     status.textContent = 'Something went wrong. Please try again.';
