@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-19 22:54 EST",
+  "updated": "2026-12-20 04:57 EST",
   "days": {
-    "20261219": {
-      "date": "Saturday, December 19",
-      "games": []
-    },
     "20261220": {
       "date": "Sunday, December 20",
       "games": [
@@ -219,6 +215,10 @@
     },
     "20261223": {
       "date": "Wednesday, December 23",
+      "games": []
+    },
+    "20261224": {
+      "date": "Thursday, December 24",
       "games": []
     }
   }
