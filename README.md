@@ -4,10 +4,6 @@ www.sotlive.net
 
 Media aggregator that surfaces upcoming soccer games televised in the USA.
 
-🥅 GOALFEED
-
-GoalFeed automatically surfaces today's goals from r/soccer — every time a goal is posted, it's collected and grouped by match. The feed refreshes a few times every hour and resets each day, so the vast majority of goals you see will be from today, though a few may carry over from the previous day depending on when the match started.
-
 ---
 
 ## Disclaimer
