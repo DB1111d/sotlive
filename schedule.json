@@ -1,28 +1,9 @@
 {
-  "updated": "2026-12-20 18:06 EST",
+  "updated": "2026-12-20 23:19 EST",
   "days": {
     "20261220": {
       "date": "Sunday, December 20",
-      "games": [
-        {
-          "league": "Serie A",
-          "time": "2:45 PM",
-          "match": "Atalanta vs Napoli",
-          "source": "Paramount+",
-          "kick_utc": "2026-12-20T19:45Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
-        },
-        {
-          "league": "La Liga",
-          "time": "3:00 PM",
-          "match": "Deportivo vs Real Madrid",
-          "source": "ESPN+",
-          "kick_utc": "2026-12-20T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-        }
-      ]
+      "games": []
     },
     "20261221": {
       "date": "Monday, December 21",
