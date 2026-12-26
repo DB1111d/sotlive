@@ -1,18 +1,9 @@
 {
-  "updated": "2026-12-26 14:57 EST",
+  "updated": "2026-12-26 18:28 EST",
   "days": {
     "20261226": {
       "date": "Saturday, December 26",
       "games": [
-        {
-          "league": "Premier League",
-          "time": "12:30 PM",
-          "match": "Hull City vs Liverpool",
-          "source": "NBC",
-          "kick_utc": "2026-12-26T17:30Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
-        },
         {
           "league": "Premier League",
           "time": "3:00 PM",
