@@ -1,19 +1,9 @@
 {
-  "updated": "2026-12-26 18:28 EST",
+  "updated": "2026-12-26 23:40 EST",
   "days": {
     "20261226": {
       "date": "Saturday, December 26",
-      "games": [
-        {
-          "league": "Premier League",
-          "time": "3:00 PM",
-          "match": "Newcastle United vs Manchester City",
-          "source": "NBC",
-          "kick_utc": "2026-12-26T20:00Z",
-          "home_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-          "away_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
-        }
-      ]
+      "games": []
     },
     "20261227": {
       "date": "Sunday, December 27",
